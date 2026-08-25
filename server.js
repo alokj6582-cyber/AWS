@@ -12,7 +12,7 @@ app.use(express.urlencoded({ extended: true }));
 
 // Routes
 app.get("/", (req, res) => {
-  res.send("Welcome to the server 2nd time!");
+  res.send("Welcome to the server 3rd time!");
 });
 
 app.listen(PORT, () => {
